@@ -65,6 +65,12 @@ export default function Home() {
             >
               Contact
             </a>
+            <a
+              className="hover:text-[#6B645A]"
+              href="mailto:thesilverclam@gmail.com"
+            >
+              thesilverclam@gmail.com
+            </a>
           </div>
           <div className="flex lg:hidden gap-x-5 font-mono font-medium uppercase items-center">
             <a
@@ -289,6 +295,12 @@ export default function Home() {
                 href="mailto:thesilverclam@gmail.com"
               >
                 Contact
+              </a>
+              <a
+                className="hover:text-[#6B645A]"
+                href="mailto:thesilverclam@gmail.com"
+              >
+                thesilverclam@gmail.com
               </a>
             </div>
             <p className="font-mono">The Silver Clam. All rights reserved.</p>
