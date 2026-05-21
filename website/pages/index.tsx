@@ -9,23 +9,55 @@ const ibmPlexMono = IBM_Plex_Mono({
 });
 
 const images = [
+  {
+    src: "/images/DSCF9065.jpg",
+    alt: "Fall foliage reflected in the calm lake",
+  },
+  {
+    src: "/images/IMG_8809.jpg",
+    alt: "Dock with red Adirondack chairs and fall foliage lake view",
+  },
   { src: "/images/IMG_8701.jpg", alt: "Lake and dock view" },
+  {
+    src: "/images/IMG_8773.jpg",
+    alt: "Exterior of The Silver Clam cottage with deck and stairs",
+  },
   { src: "/images/IMG_8710.jpg", alt: "The Silver Clam house" },
+  { src: "/images/IMG_9281.jpg", alt: "Second Building at Silver Clam" },
   { src: "/images/DSCF9107.jpg", alt: "Stairs up to the Silver Clam Cottage" },
+  {
+    src: "/images/IMG_8614.jpg",
+    alt: "Deck with wicker chairs overlooking the lake",
+  },
+  {
+    src: "/images/DSCF8889.jpg",
+    alt: "Wine glasses on the deck railing overlooking the lake",
+  },
+  { src: "/images/IMG_8838.jpg", alt: "Deck looking onto water" },
+  { src: "/images/IMG_8834.jpg", alt: "Weber BBQ grill on the deck" },
+  { src: "/images/IMG_8823.jpg", alt: "BBQ Area" },
+  {
+    src: "/images/IMG_8769.jpg",
+    alt: "Fire pit with Adirondack chairs surrounded by autumn woods",
+  },
+  { src: "/images/IMG_9294.jpg", alt: "Fire Pit" },
+  {
+    src: "/images/IMG_8376.jpg",
+    alt: "Wood stove and open-plan living and kitchen area",
+  },
+  { src: "/images/IMG_9219.jpg", alt: "Fireplace" },
+  { src: "/images/IMG_8549.jpg", alt: "Couch" },
+  { src: "/images/IMG_9259.jpg", alt: "Silver Clam Lounge Area" },
+  { src: "/images/IMG_8395.jpg", alt: "Kitchen" },
+  { src: "/images/IMG_8473.jpg", alt: "Dining Area" },
+  {
+    src: "/images/IMG_8455.jpg",
+    alt: "Cozy bedroom with wood walls and bedside sconces",
+  },
+  { src: "/images/IMG_9268.jpg", alt: "Silver Clam beds" },
   { src: "/images/IMG_8343.jpg", alt: "Bunk beds" },
   { src: "/images/IMG_8356.jpg", alt: "Shower and bathroom" },
-  { src: "/images/IMG_8395.jpg", alt: "Kitchen" },
-  { src: "/images/IMG_8457.jpg", alt: "Bedroom" },
-  { src: "/images/IMG_8473.jpg", alt: "Dining Area" },
   { src: "/images/IMG_8529.jpg", alt: "Silver Clam Key" },
-  { src: "/images/IMG_8549.jpg", alt: "Couch" },
-  { src: "/images/IMG_8823.jpg", alt: "BBQ Area" },
-  { src: "/images/IMG_8838.jpg", alt: "Deck looking onto water" },
-  { src: "/images/IMG_9219.jpg", alt: "Fireplace" },
-  { src: "/images/IMG_9294.jpg", alt: "Fire Pit" },
-  { src: "/images/IMG_9281.jpg", alt: "Second Building at Silver Clam" },
-  { src: "/images/IMG_9259.jpg", alt: "Silver Clam Lounge Area" },
-  { src: "/images/IMG_9268.jpg", alt: "Silver Clam beds" },
 ];
 
 export default function Home() {
@@ -292,7 +324,9 @@ export default function Home() {
               </a>
             </div>
             <p className="font-mono lg:text-right">thesilverclam@gmail.com</p>
-            <p className="font-mono lg:text-right">The Silver Clam. All rights reserved.</p>
+            <p className="font-mono lg:text-right">
+              The Silver Clam. All rights reserved.
+            </p>
           </div>
         </div>
       </footer>
